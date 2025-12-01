@@ -1,0 +1,20 @@
+[
+  {
+    "name": "small-tcp-test",
+    "protocol": "tcp",
+    "address": "127.0.0.1:9000",
+    "connections": 50,
+    "message": "hello",
+    "interval_ms": 500,
+    "duration_sec": 20
+  },
+  {
+    "name": "udp-burst",
+    "protocol": "udp",
+    "address": "127.0.0.1:9001",
+    "connections": 200,
+    "message": "ping",
+    "interval_ms": 100,
+    "duration_sec": 10
+  }
+]
